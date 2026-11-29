@@ -1,0 +1,7 @@
+{
+  "example": {
+    "default_slots": 1,
+    "hover_text_color": "0xffaaff",
+    "slot_priority": 1000
+  }
+}

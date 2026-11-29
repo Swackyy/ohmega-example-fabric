@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "example",
+  "id": "ohmega_example",
   "version": "${version}",
   "name": "Ohmega Example Mod",
   "description": "",
@@ -10,7 +10,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.swacky.example.OhmegaTest"
+      "com.swacky.example.common.ExampleMain"
+    ],
+    "fabric-datagen": [
+      "com.swacky.example.datagen.ExampleDatagenMain"
     ]
   },
   "depends": {

@@ -1,4 +1,4 @@
-package com.swacky.example;
+package com.swacky.example.common.item;
 
 import com.swacky.ohmega.api.common.item.AccessoryContext;
 import com.swacky.ohmega.api.common.item.IAccessory;
